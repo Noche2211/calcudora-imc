@@ -1,38 +1,130 @@
-.App {
-  text-align: center;
-}
+/* Fondo general */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
+  /* Fondo pastel */
+  background: linear-gradient(to bottom, #b8d8ff, #ffd6ec);
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+  /* Centra el contenido */
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  align-items: center;
+
+  /* Altura completa */
+  height: 100vh;
+}
+
+/* Contenedor principal */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Tarjeta principal */
+.card {
+
+  /* Fondo blanco */
+  background-color: white;
+
+  /* Espaciado interno */
+  padding: 30px;
+
+  /* Bordes redondeados */
+  border-radius: 20px;
+
+  /* Sombra suave */
+  box-shadow: 6px 6px 0px #ffb6d9;
+
+  /* Ancho */
+  width: 320px;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Estilo pixel */
+  border: 4px solid #8ec5ff;
+}
+
+/* Título */
+h1 {
+  color: #ff7eb6;
+  margin-bottom: 5px;
+}
+
+/* Subtítulo */
+.subtitulo {
+  color: #6c8cff;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+input {
+
+  /* Tamaño */
+  width: 90%;
+
+  /* Espaciado */
+  padding: 10px;
+  margin-bottom: 15px;
+
+  /* Bordes */
+  border: 3px solid #a5d2ff;
+
+  /* Bordes redondeados */
+  border-radius: 10px;
+
+  /* Tamaño del texto */
+  font-size: 16px;
+}
+
+/* Botón */
+button {
+
+  /* Espaciado */
+  padding: 12px 20px;
+
+  /* Color del botón */
+  background-color: #ff9ecf;
+
+  /* Texto */
   color: white;
+
+  /* Quita borde */
+  border: none;
+
+  /* Bordes redondeados */
+  border-radius: 10px;
+
+  /* Cursor */
+  cursor: pointer;
+
+  /* Tamaño */
+  font-size: 16px;
+
+  /* Estilo pixel */
+  box-shadow: 4px 4px 0px #8ec5ff;
 }
 
-.App-link {
-  color: #61dafb;
+/* Efecto al pasar el mouse */
+button:hover {
+  transform: scale(1.03);
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Resultado */
+.resultado {
+  margin-top: 20px;
+}
+
+/* Texto resultado */
+.resultado h2 {
+  color: #6c8cff;
+}
+
+/* Mensaje */
+.resultado p {
+  color: #ff7eb6;
+  font-weight: bold;
 }
